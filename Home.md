@@ -6,4 +6,4 @@
 
 APP下载页：https://yulp782.com/mobi
 
-或者，向 [uu.999@qq.com](mailto:uu.999@qq.com) 发送任意邮件 将得到自动回复邮件内含最新域名
+或者，向 ming13838389438@gmail.com  发送任意邮件 将得到自动回复邮件内含最新域名
